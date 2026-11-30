@@ -47,7 +47,7 @@ def render_state_comparison():
         tourism = load_tourism_data().copy()
         snap = load_sustainability_snapshot().copy()
     except (FileNotFoundError, KeyError, ValueError) as exc:
-        st.error(f'Unable to load project datasets: {exc}')
+        st.error('Unable to load project datasets. Please reload the application or contact the project team.')
         return
     tourism['state'] = tourism['state'].astype(str).str.strip()
     snap['state'] = snap['state'].astype(str).str.strip()

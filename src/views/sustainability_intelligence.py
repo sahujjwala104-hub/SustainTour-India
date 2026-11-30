@@ -52,7 +52,7 @@ def render_sustainability_intelligence():
     try:
         snap, tourism = _latest_frame()
     except (FileNotFoundError, KeyError, ValueError) as exc:
-        st.error(f'Unable to load validated sustainability datasets: {exc}')
+        st.error('Unable to load validated sustainability datasets. Please reload the application or contact the project team.')
         return
 
     years = sorted(tourism['year'].dropna().astype(int).unique().tolist(), reverse=True)

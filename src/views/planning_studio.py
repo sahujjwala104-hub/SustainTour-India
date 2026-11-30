@@ -69,7 +69,7 @@ def render_planning_studio():
     try:
         data = load_tourism_data().copy()
     except (FileNotFoundError, ValueError, KeyError) as exc:
-        st.error(f'Could not load tourism data: {exc}')
+        st.error('Could not load tourism data. Please reload the application or contact the project team.')
         return
     years = sorted(data['year'].dropna().astype(int).unique(), reverse=True)
     year = st.selectbox('Select tourism year', years, key='planning_year')

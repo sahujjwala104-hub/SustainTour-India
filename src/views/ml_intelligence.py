@@ -85,7 +85,7 @@ def render_ml_intelligence():
         df['foreign_share_pct'] = pd.to_numeric(df['foreign_share_pct'], errors='coerce')
         df = df.dropna(subset=['state','year','total_visits']).sort_values(['state','year'])
     except Exception as exc:
-        st.error(f'Could not load tourism data: {exc}')
+        st.error('Could not load tourism data. Please reload the application or contact the project team.')
         return
     tab_forecast, tab_cluster = st.tabs(['📈 Demand Forecasting', '🧩 State Clustering'])
     with tab_forecast:
