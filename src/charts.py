@@ -83,7 +83,7 @@ def create_india_choropleth(
     )
     fig.update_traces(hovertemplate=hovertemplate)
     
-        fig.update_layout(
+    fig.update_layout(
         margin={"r": 0, "t": 10, "l": 0, "b": 0},
         height=620,
         coloraxis_colorbar=dict(
