@@ -83,16 +83,27 @@ def create_india_choropleth(
     )
     fig.update_traces(hovertemplate=hovertemplate)
     
-    fig.update_layout(
+        fig.update_layout(
         margin={"r": 0, "t": 10, "l": 0, "b": 0},
         height=620,
         coloraxis_colorbar=dict(
-            title=dict(text=label, font=dict(size=12, family="Plus Jakarta Sans")),
+            title=dict(
+                text=label,
+                font=dict(
+                    size=14,
+                    family="Plus Jakarta Sans",
+                    color="#0F172A"
+                )
+            ),
+            tickfont=dict(
+                size=13,
+                color="#0F172A"
+            ),
             thickness=16,
             len=0.75,
             x=0.02,
             y=0.5,
-            bgcolor="rgba(255, 255, 255, 0.85)",
+            bgcolor="rgba(255, 255, 255, 0.95)",
             bordercolor="#CBD5E1",
             borderwidth=1
         ),
